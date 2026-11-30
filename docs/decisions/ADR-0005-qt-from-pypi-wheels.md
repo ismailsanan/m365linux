@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-049), conditional on SPIKE-001
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 We need Qt WebEngine ≥ 6.12 (NFR-COMP-02) and must ship a release within 14 days of an engine security release (NFR-SEC-10, D-043). Wayland screen sharing needs a WebEngine build with PipeWire (CON-06).

@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-049)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 Teams/Outlook notifications must appear as native Linux notifications (FR-F9-01, D-018), clickable to bring the app forward (FR-F9-02).

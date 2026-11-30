@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-076) — refines the SPIKE-001 condition of ADR-0005
 - **Date:** 2026-11-07
-- **Deciders:** Project owner (standing instruction "go as recommended"), Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 ADR-0005 accepted PySide6 wheels from PyPI on condition that SPIKE-001 confirms Wayland screen sharing. SPIKE-001 round 1 [Verified]: the `pyside6-webengine 6.12.0.140` wheel contains **no PipeWire / ScreenCast portal support** and **no H.264** (WebRTC video: VP8, VP9, AV1). Debian/Kali ship Qt WebEngine 6.10 (below the 6.12 minimum).

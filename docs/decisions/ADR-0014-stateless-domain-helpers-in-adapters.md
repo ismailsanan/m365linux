@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-060)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 - **Refines:** ADR-0013 (layer rule 3 in 03 §4.5)
 
 ## Context

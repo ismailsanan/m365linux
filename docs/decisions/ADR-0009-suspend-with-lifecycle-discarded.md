@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-049)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 Word, Excel, PowerPoint, OneDrive and SharePoint are suspended when their time since last shown exceeds the delay (FR-F6-03, D-020); suspended services must release memory (NFR-PERF-03). Teams and Outlook are never suspended (FR-F6-02).

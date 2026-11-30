@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-056)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 - **Extends:** ADR-0003 (remains valid)
 
 ## Context

@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-049)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 The catalogue is the security policy (D-007): fixed, not modifiable at runtime (FR-F2-04), the only place for Microsoft addresses (NFR-MAINT-05), changes need review (PROC-04).
