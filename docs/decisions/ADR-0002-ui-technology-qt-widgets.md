@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-049)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 The app-owned UI is small: main window, sidebar, welcome/offline screens, dialogs (security key, permissions, downloads), settings. It must be keyboard-operable and screen-reader friendly (NFR-USE-03). The project is also a learning vehicle (G-7).

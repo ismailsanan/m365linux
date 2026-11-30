@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (amends ADR-0009 for Word and Excel)
 - **Date:** 2026-11-30
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 The owner reported Word and Excel as slow to come back after being off-screen, and laggy while working. Under ADR-0009 a suspended service is Discarded, so returning to it reloads the whole Office web app.

@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-053)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 The app refuses to run without the engine sandbox (FR-PLAT-07). With bundled PySide6 wheels (ADR-0005) the sandbox needs unprivileged user namespaces; Ubuntu ≥ 23.10 restricts them via AppArmor unless the application has an AppArmor profile [Verified: Qt WebEngine platform notes]. Without a profile the app would not start on Ubuntu. Found in REV-003 (AS-5).

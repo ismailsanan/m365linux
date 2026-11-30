@@ -2,7 +2,7 @@
 
 - **Status:** Proposed (pending SPIKE-001)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 The app embeds the Microsoft 365 web apps. Sign-in must happen inside the embedded engine (D-003), so the engine itself must support FIDO2/WebAuthn on Linux (G-3, NFR-COMP-04), Teams calls and screen sharing (FR-F6-08), user-gesture information (FR-F7-02/04, Qt ≥ 6.12) and per-origin permissions (FR-F7-10). Must be open source (D-001, CON-08).

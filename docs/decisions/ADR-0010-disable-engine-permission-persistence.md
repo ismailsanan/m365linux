@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-051 B2)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 Since Qt 6.8, `QWebEngineProfile` stores permission answers itself; the default policy is *StoreOnDisk* [Verified: Qt docs]. Remembered answers may then never reach our `permissionRequested` handler, bypassing "ask every time" for screen sharing (FR-F7-11b), revocation in Settings (FR-F7-16), the wipe (FR-F4-04) and MOD-PERM as the single decision point (FR-F7-10). Found in REV-003 (AS-3).

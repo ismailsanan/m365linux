@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-053)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 ADR-0003 requires the domain core to import nothing from Qt or other layers, and REV-003 (AR-1) requires dependencies to point inwards without cycles. Rules that are only written down drift over time.

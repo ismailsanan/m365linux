@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-049)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 NFR-MAINT-03 requires automated tests, linting and type checking on every pull request; NFR-SEC-08 requires pinned dependencies.

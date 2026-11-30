@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-049)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 Settings, remembered permissions and organisation hosts are stored locally, without secrets (FR-F10-04), files 0600 (NFR-SEC-07). Fewer dependencies reduce supply-chain risk (NFR-SEC-08).

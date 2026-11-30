@@ -2,7 +2,7 @@
 
 - **Status:** Accepted (D-049)
 - **Date:** 2026-11-04
-- **Deciders:** Project owner, Claude (advisor)
+- **Deciders:** Project owner
 
 ## Context
 All navigation, link and permission decisions (F7) are security-critical, must reach 90 % test coverage (NFR-MAINT-04) and must be reviewable (PROC-01).
