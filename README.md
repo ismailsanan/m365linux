@@ -106,11 +106,6 @@ M365Linux is free and open source. If it helps you, you can support its developm
 **[GitHub Sponsors](https://github.com/sponsors/ismailsanan)**. GitHub takes no fee on sponsorships from
 personal accounts, so your support goes to the developer.
 
-## Contributors
-
-- [ismailsanan](https://github.com/ismailsanan): author and maintainer
-- [Claude](https://claude.com/claude-code) (Anthropic): AI pair programmer
-
 ## License
 
 [GPL-3.0](LICENSE).
